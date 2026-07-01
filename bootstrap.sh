@@ -45,6 +45,7 @@ install_dependencies() {
     brew install --cask docker-desktop
     brew install --cask ghostty
     brew install --cask visual-studio-code
+    brew install --cask sol
     
     # Install Dark Notify (for automatic dark mode in tmux and neovim)
     brew install cormacrelf/tap/dark-notify
@@ -63,6 +64,7 @@ create_directories() {
     mkdir -p ~/.claude
     mkdir -p ~/.config/ghostty
     mkdir -p ~/.config/git
+    mkdir -p ~/.config/sol
     mkdir -p ~/.config/tmux
     mkdir -p "$HOME/Library/Application Support/Code/User"
 }
@@ -83,7 +85,10 @@ create_symlinks() {
     
     # Neovim
     ln -sfn ~/.dotfiles/nvim.symlink ~/.config/nvim
-    
+
+    # Sol
+    ln -sf ~/.dotfiles/sol/config.json.symlink ~/.config/sol/config.json
+
     # Tmux
     ln -sf ~/.dotfiles/tmux/tmux.conf.symlink ~/.config/tmux/tmux.conf
     
