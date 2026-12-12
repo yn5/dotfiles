@@ -53,5 +53,7 @@
   "redhat.telemetry.enabled": true,
   "[xml]": {
     "editor.defaultFormatter": "redhat.vscode-xml"
-  }
+  },
+  "update.showReleaseNotes": false,
+  "claudeCode.hideOnboarding": true
 }
