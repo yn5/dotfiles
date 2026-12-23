@@ -1,6 +1,5 @@
-# Claude Code in the terminal uses the Weasel & Fox account's config dir. Since 2026-12-12 each
-# Claude account has its own Claude Desktop copy and config dir, and ~/.claude belongs to neither
-# (wslfx mind palace, memory/claude-desktop-two-accounts.md). A value that is already set wins, so
-# sessions started from a Desktop copy (Claude Luscii sets ~/.claude-omron) keep their own.
-# Luscii in a terminal: CLAUDE_CONFIG_DIR=~/.claude-omron claude
+# Claude Code in the terminal uses ~/.claude-wslfx instead of the default ~/.claude, because each
+# Claude account on this machine has its own config dir. A value that is already set wins, so
+# sessions started by another account's desktop app keep their own.
+# Another account in a terminal: CLAUDE_CONFIG_DIR=~/.claude-<account> claude
 export CLAUDE_CONFIG_DIR="${CLAUDE_CONFIG_DIR:-$HOME/.claude-wslfx}"

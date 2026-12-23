@@ -11,6 +11,17 @@ For MacOS.
    ~/.dotfiles/bootstrap.sh
    ```
 4. Logout and login to make the change of `ApplePressAndHoldEnabled` take effect
+5. Build and install Sol from [the fork](https://github.com/weaselandfox/sol#install-this-fork). The
+   bootstrap script only links its settings: Homebrew's `sol` is the original and would overwrite the fork
+6. Open Spaceman (tiling window manager) and give it Accessibility access
+
+## Keeping this up to date
+
+- Settings are symlinked, so a change made in an app shows up here as a git diff. Commit it.
+- Sol is the exception: when it saves a setting, it replaces the symlink with a plain file. Copy
+  `~/.config/sol/config.json` over `sol/config.json.symlink`, then link it again as in `bootstrap.sh`.
+- Installed or dropped a tool that belongs on every machine? Update `bootstrap.sh`.
+- Changed VS Code extensions? Run `vscode-extensions-save`.
 
 ## Troubleshooting
 

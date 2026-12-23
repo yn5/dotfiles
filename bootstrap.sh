@@ -42,10 +42,18 @@ install_dependencies() {
     brew install zsh
     brew install tree
     brew install diff-so-fancy
+    brew install gh # git/config.symlink uses it to sign in to GitHub
+    brew install bun
+    brew install cocoapods
+    brew install gitleaks
+    brew install xcodegen
+    brew install xcbeautify
+    brew install xcode-build-server
     brew install --cask docker-desktop
     brew install --cask ghostty
     brew install --cask visual-studio-code
-    brew install --cask sol
+    brew install --cask claude-code
+    brew install --cask anomaly-spaceman # not "spaceman", an unrelated menu bar app
     
     # Install Dark Notify (for automatic dark mode in tmux and neovim)
     brew install cormacrelf/tap/dark-notify
@@ -66,6 +74,7 @@ create_directories() {
     mkdir -p ~/.config/sol
     mkdir -p ~/.config/tmux
     mkdir -p "$HOME/Library/Application Support/Code/User"
+    mkdir -p "$HOME/Library/Application Support/Spaceman"
 }
 
 # Create symlinks
@@ -84,6 +93,9 @@ create_symlinks() {
 
     # Sol
     ln -sf ~/.dotfiles/sol/config.json.symlink ~/.config/sol/config.json
+
+    # Spaceman
+    ln -sf ~/.dotfiles/spaceman/config.toml.symlink "$HOME/Library/Application Support/Spaceman/config.toml"
 
     # Tmux
     ln -sf ~/.dotfiles/tmux/tmux.conf.symlink ~/.config/tmux/tmux.conf
