@@ -1,6 +1,6 @@
 [user]
 	name = yn5
-	email = ynsnetmail@gmail.com
+	email = 1705585+yn5@users.noreply.github.com
 [alias]
         rbc = rebase --continue
         rba = rebase --abort
