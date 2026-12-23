@@ -1,7 +1,14 @@
+anthropic.claude-code
 denoland.vscode-deno
 github.vscode-github-actions
 llvm-vs-code-extensions.lldb-dap
 ms-azuretools.vscode-containers
 ms-vscode-remote.remote-containers
 ms-vscode.makefile-tools
+openai.chatgpt
+openai.codex-audio
+redhat.vscode-xml
+streetsidesoftware.code-spell-checker
+sweetpad.sweetpad
 swiftlang.swift-vscode
+vadimcn.vscode-lldb
