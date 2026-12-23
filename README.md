@@ -11,9 +11,10 @@ For MacOS.
    ~/.dotfiles/bootstrap.sh
    ```
 4. Logout and login to make the change of `ApplePressAndHoldEnabled` take effect
-5. Build and install Sol from [the fork](https://github.com/weaselandfox/sol#install-this-fork). The
+5. Install Xcode and Things from the App Store
+6. Build and install Sol from [the fork](https://github.com/weaselandfox/sol#install-this-fork). The
    bootstrap script only links its settings: Homebrew's `sol` is the original and would overwrite the fork
-6. Open Spaceman (tiling window manager) and give it Accessibility access
+7. Open Spaceman (tiling window manager) and give it Accessibility access
 
 ## Keeping this up to date
 

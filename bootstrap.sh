@@ -49,11 +49,50 @@ install_dependencies() {
     brew install xcodegen
     brew install xcbeautify
     brew install xcode-build-server
+    brew install swiftlint
+    brew install deno
+    brew install ruby
+    brew install supabase
+    brew install hashicorp/tap/terraform
+    brew install googleworkspace-cli
+    brew install poppler
     brew install --cask docker-desktop
     brew install --cask ghostty
     brew install --cask visual-studio-code
     brew install --cask claude-code
     brew install --cask anomaly-spaceman # not "spaceman", an unrelated menu bar app
+
+    # Everyday apps
+    brew install --cask beeper
+    brew install --cask brave-browser
+    brew install --cask bruno
+    brew install --cask chatgpt
+    brew install --cask claude
+    brew install --cask figma
+    brew install --cask gcloud-cli
+    brew install --cask google-chrome
+    brew install --cask google-drive
+    brew install --cask granola
+    brew install --cask grok-build-app # Cursor
+    brew install --cask keepingyouawake
+    brew install --cask loom
+    brew install --cask maccy
+    brew install --cask microsoft-teams
+    brew install --cask notion
+    brew install --cask notion-calendar
+    brew install --cask obsidian
+    brew install --cask postman
+    brew install --cask readdle-spark
+    brew install --cask sf-symbols
+    brew install --cask slack
+    brew install --cask sonos
+    brew install --cask spotify
+    brew install --cask stats
+    brew install --cask supercollider
+    brew install --cask wacom-tablet
+    brew install --cask wispr-flow
+    brew install --cask zen
+    brew install --cask zoom
     
     # Install Dark Notify (for automatic dark mode in tmux and neovim)
     brew install cormacrelf/tap/dark-notify
