@@ -11,7 +11,8 @@
   "showUpcomingEvent": false,
   "scratchPadColor": "SYSTEM",
   "searchFolders": [],
-  "searchEngine": "duckduckgo",
+  "searchEngine": "google",
+  "emojiSkinTone": "default",
   "customSearchUrl": "https://google.com/search?q=%s",
   "shortcuts": {
     "lock": "command+option+q",
