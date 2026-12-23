@@ -1,6 +1,32 @@
 version = 1
 
-# Control+Option instead of Option, because on a Dutch layout Option+2 types the euro sign.
-# Leave Sol without Control+Option window shortcuts, or the two clash.
-[shortcuts]
-modifier = "ctrl+alt"
+[settings.gaps]
+inner = 5
+top = 5
+bottom = 5
+left = 5
+right = 5
+
+[[workspaces]]
+workspace = 6
+monitor = "main"
+
+[[workspaces]]
+workspace = 7
+monitor = "main"
+
+[[workspaces]]
+workspace = 8
+monitor = "main"
+
+[[workspaces]]
+workspace = 9
+monitor = "main"
+
+[[workspaces]]
+workspace = 10
+monitor = "main"
+
+[[workspaces]]
+workspace = 1
+monitor = "secondary"
