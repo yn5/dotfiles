@@ -1,8 +1,5 @@
 # Add fastlane to PATH
-export PATH="$HOME/.local/bin:$HOME/.fastlane/bin:$HOME/.dotfiles/linux/bin:$HOME/.pyenv/bin:$PATH"
-
-# Add Android SDK platform tools to PATH
-export PATH="$PATH:$HOME/Library/Android/sdk/platform-tools/"
+export PATH="$HOME/.local/bin:$HOME/.fastlane/bin:$PATH"
 
 # Disable auto title for tmuxinator
 export DISABLE_AUTO_TITLE='true'
@@ -117,32 +114,7 @@ fi
  export NVM_DIR="$HOME/.nvm"
 
 
-# tabtab source for serverless package
-# uninstall by removing these lines or running `tabtab uninstall serverless`
-[[ -f /home/yn5/.npm/_npx/8015/lib/node_modules/serverless/node_modules/tabtab/.completions/serverless.zsh ]] && . /home/yn5/.npm/_npx/8015/lib/node_modules/serverless/node_modules/tabtab/.completions/serverless.zsh
-# tabtab source for sls package
-# uninstall by removing these lines or running `tabtab uninstall sls`
-[[ -f /home/yn5/.npm/_npx/8015/lib/node_modules/serverless/node_modules/tabtab/.completions/sls.zsh ]] && . /home/yn5/.npm/_npx/8015/lib/node_modules/serverless/node_modules/tabtab/.completions/sls.zsh
-
-# pyenv
-if command -v pyenv 1>/dev/null 2>&1; then
-  eval "$(pyenv init -)"
-fi
-
 # tabtab source for packages
 # uninstall by removing these lines
 [[ -f ~/.config/tabtab/__tabtab.zsh ]] && . ~/.config/tabtab/__tabtab.zsh || true
 export PATH="/opt/homebrew/opt/ruby/bin:$PATH"
-
-# pnpm
-export PNPM_HOME="/Users/yn5/Library/pnpm"
-case ":$PATH:" in
-  *":$PNPM_HOME:"*) ;;
-  *) export PATH="$PNPM_HOME:$PATH" ;;
-esac
-# pnpm end
-
-# Added by LM Studio CLI (lms)
-export PATH="$PATH:/Users/yn5/.lmstudio/bin"
-# End of LM Studio CLI section
-
