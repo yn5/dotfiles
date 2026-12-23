@@ -6,14 +6,17 @@ For MacOS.
 
 1. Run `git` in a terminal window so MacOS will prompt with an option to install it
 2. Clone this repo into `~/.dotfiles`
-3. Run the bootstrap script
+3. Install Xcode and Things from the App Store. Open Xcode once and add your Apple account under
+   Settings → Accounts: Sol is built with it
+4. Run the bootstrap script
    ```bash
    ~/.dotfiles/bootstrap.sh
    ```
-4. Logout and login to make the change of `ApplePressAndHoldEnabled` take effect
-5. Install Xcode and Things from the App Store
-6. Build and install Sol from [the fork](https://github.com/weaselandfox/sol#install-this-fork). The
-   bootstrap script only links its settings: Homebrew's `sol` is the original and would overwrite the fork
+5. Logout and login to make the change of `ApplePressAndHoldEnabled` take effect
+6. Give Sol Accessibility access when macOS asks. The bootstrap script builds it from
+   [the fork](https://github.com/weaselandfox/sol#install-this-fork) in `~/code/wslfx/sol` (set `SOL_DIR`
+   for another place). If Xcode wasn't ready, it says what to do; then run `~/.dotfiles/sol/install.sh`.
+   Don't use Homebrew's `sol`: that is the original and would overwrite the fork
 7. Open Spaceman (tiling window manager) and give it Accessibility access
 
 ## Keeping this up to date

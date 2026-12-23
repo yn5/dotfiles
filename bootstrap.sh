@@ -50,12 +50,9 @@ install_dependencies() {
     brew install xcbeautify
     brew install xcode-build-server
     brew install swiftlint
-    brew install deno
-    brew install ruby
-    brew install supabase
     brew install hashicorp/tap/terraform
     brew install googleworkspace-cli
-    brew install poppler
+    brew install poppler # PDF tools, Claude Code reads PDF pages with them
     brew install --cask docker-desktop
     brew install --cask ghostty
     brew install --cask visual-studio-code
@@ -64,24 +61,19 @@ install_dependencies() {
 
     # Everyday apps
     brew install --cask beeper
-    brew install --cask brave-browser
     brew install --cask bruno
-    brew install --cask chatgpt
     brew install --cask claude
     brew install --cask figma
     brew install --cask gcloud-cli
     brew install --cask google-chrome
     brew install --cask google-drive
     brew install --cask granola
-    brew install --cask grok-build-app # Cursor
     brew install --cask keepingyouawake
     brew install --cask loom
     brew install --cask maccy
-    brew install --cask microsoft-teams
     brew install --cask notion
     brew install --cask notion-calendar
     brew install --cask obsidian
-    brew install --cask postman
     brew install --cask readdle-spark
     brew install --cask sf-symbols
     brew install --cask slack
@@ -89,7 +81,6 @@ install_dependencies() {
     brew install --cask spotify
     brew install --cask stats
     brew install --cask supercollider
-    brew install --cask wacom-tablet
     brew install --cask wispr-flow
     brew install --cask zen
     brew install --cask zoom
@@ -147,6 +138,12 @@ create_symlinks() {
     ln -sf ~/.dotfiles/zsh/zshrc.symlink ~/.zshrc
 }
 
+# Build and install the Sol fork. Skips itself with instructions when Xcode isn't ready.
+install_sol() {
+    print_status "Installing Sol..."
+    ~/.dotfiles/sol/install.sh
+}
+
 # Install VS Code extensions
 install_vscode_extensions() {
     print_status "Installing VS Code extensions..."
@@ -186,6 +183,7 @@ main() {
     create_symlinks
     install_vscode_extensions
     configure
+    install_sol # last: it takes long, and its settings must be linked first
     
     print_status "Bootstrap complete! Please restart your terminal."
 }
