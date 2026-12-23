@@ -1,0 +1,6 @@
+version = 1
+
+# Control+Option instead of Option, because on a Dutch layout Option+2 types the euro sign.
+# Leave Sol without Control+Option window shortcuts, or the two clash.
+[shortcuts]
+modifier = "ctrl+alt"
