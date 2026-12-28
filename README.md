@@ -25,8 +25,9 @@ Meant for a fresh install. It installs only what is used often.
 ~/.dotfiles/bootstrap.sh
 ```
 
-It asks for your password a few times, so stay around. At the end it lists what didn't work; it is
-safe to run again.
+It asks for your password at the start, and again once Docker, Google Drive, NordVPN and Zoom are
+downloaded. After that it needs nothing from you. At the end it lists what didn't work; it is safe to
+run again.
 
 ### After the script
 

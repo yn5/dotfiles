@@ -25,8 +25,9 @@ try() {
 # Check if Homebrew is installed, install if not
 install_homebrew() {
     if [ ! -x /opt/homebrew/bin/brew ]; then
-        print_status "Installing Homebrew..."
-        /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+        print_status "Installing Homebrew (asks for your password first)..."
+        sudo -v
+        NONINTERACTIVE=1 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
     else
         print_status "Homebrew already installed"
     fi
@@ -54,11 +55,18 @@ select_xcode() {
 # Install dependencies using Homebrew. Only what is used often.
 install_dependencies() {
     print_status "Installing dependencies..."
-    
+
+    # Don't ask y/n for every package that brings others along
+    export HOMEBREW_NO_ASK=1
+
     try brew update
 
     # First, because signing in to everything else needs it
     try brew install --cask 1password
+
+    # These need your password. Every brew command asks for it again, so install them in one.
+    print_status "Installing the apps that need your password. It asks once they are downloaded."
+    try brew install --cask docker-desktop google-drive nordvpn zoom
 
     # Tools
     try brew install git
@@ -77,7 +85,6 @@ install_dependencies() {
     try brew install swiftlint
     try brew install googleworkspace-cli
     try brew install poppler # PDF tools, Claude Code reads PDF pages with them
-    try brew install --cask docker-desktop
     try brew install --cask ghostty
     try brew install --cask visual-studio-code
     try brew install --cask claude-code
@@ -89,11 +96,9 @@ install_dependencies() {
     try brew install --cask figma
     try brew install --cask gcloud-cli
     try brew install --cask google-chrome
-    try brew install --cask google-drive
     try brew install --cask granola
     try brew install --cask keepingyouawake
     try brew install --cask maccy
-    try brew install --cask nordvpn
     try brew install --cask notion
     try brew install --cask notion-calendar
     try brew install --cask obsidian
@@ -102,7 +107,6 @@ install_dependencies() {
     try brew install --cask spotify
     try brew install --cask stats
     try brew install --cask zen
-    try brew install --cask zoom
 
     # Install Oh My Zsh. Unattended, or it opens a new shell and this script waits until you leave it.
     if [ ! -d "$HOME/.oh-my-zsh" ]; then
@@ -180,9 +184,11 @@ install_vscode_extensions() {
         return
     fi
 
+    local extension options=()
     while IFS= read -r extension; do
-        try code --install-extension "$extension" --force < /dev/null
+        options+=(--install-extension "$extension")
     done < ~/.dotfiles/vscode/extensions.txt
+    code "${options[@]}" --force || FAILED+=("VS Code extensions (see above for which)")
 }
 
 # Set macOS settings. Some only take effect after logging out and in.
