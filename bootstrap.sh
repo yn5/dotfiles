@@ -43,8 +43,7 @@ install_homebrew() {
     fi
 }
 
-# Install dependencies using Homebrew. Only what is used often: the rest is in the README under
-# "Install when needed".
+# Install dependencies using Homebrew. Only what is used often.
 install_dependencies() {
     print_status "Installing dependencies..."
     

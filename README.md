@@ -4,8 +4,7 @@ For MacOS.
 
 ## Bootstrapping a new machine
 
-Meant for a fresh install. It installs only what is used often; the rest is under
-[Install when needed](#install-when-needed).
+Meant for a fresh install. It installs only what is used often.
 
 ### Before the script
 
@@ -49,27 +48,12 @@ safe to run again.
    called System & App Protection Override
 7. Make Zen the default browser, in its own settings
 
-## Install when needed
-
-Used now and then, so not part of the script.
-
-| What | Install |
-|------|---------|
-| Bruno (API client) | `brew install --cask bruno` |
-| Loom (screen recordings) | `brew install --cask loom` |
-| SF Symbols (Apple's icons) | `brew install --cask sf-symbols` |
-| Sonos | `brew install --cask sonos` |
-| SuperCollider (sound programming) | `brew install --cask supercollider` |
-| Terraform | `brew install hashicorp/tap/terraform` |
-| Wispr Flow (dictation) | `brew install --cask wispr-flow` |
-
 ## Keeping this up to date
 
 - Settings are symlinked, so a change made in an app shows up here as a git diff. Commit it.
 - Sol is the exception: when it saves a setting, it replaces the symlink with a plain file. Copy
   `~/.config/sol/config.json` over `sol/config.json.symlink`, then link it again as in `bootstrap.sh`.
-- Installed or dropped a tool that belongs on every machine? Update `bootstrap.sh`, or the list above
-  when it is only used now and then.
+- Installed or dropped a tool that belongs on every machine? Update `bootstrap.sh`.
 - Changed a macOS setting worth keeping? Add it to `configure` in `bootstrap.sh`.
 - Changed VS Code extensions? Run `vscode-extensions-save`.
 
