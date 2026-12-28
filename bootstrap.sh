@@ -215,6 +215,9 @@ configure() {
 
     # Dock: hide it, keep Spaces in a fixed order, group windows by app in Mission Control
     defaults write com.apple.dock autohide -bool true
+    # Only open apps: nothing kept in the Dock, no recently used apps
+    defaults write com.apple.dock persistent-apps -array
+    defaults write com.apple.dock show-recents -bool false
     defaults write com.apple.dock mru-spaces -bool false
     defaults write com.apple.dock expose-group-apps -bool true
     # Bottom-right corner with cmd held down: display to sleep
