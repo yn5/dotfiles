@@ -54,8 +54,3 @@ safe to run again.
 - Installed or dropped a tool that belongs on every machine? Update `bootstrap.sh`.
 - Changed a macOS setting worth keeping? Add it to `configure` in `bootstrap.sh`.
 - Changed VS Code extensions? Run `vscode-extensions-save`.
-
-## Troubleshooting
-
-### Tmux colors
-If the theme colors aren't applied after first running the bootstrap script you can try pressing `prefix` + I (capital i, as in Install) to fetch the plugin. Or try running the script in ` ~/.tmux/plugins/tpm/bin/install_plugins`.

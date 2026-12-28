@@ -62,10 +62,8 @@ install_dependencies() {
 
     # Tools
     try brew install git
-    try brew install neovim
     try brew install nvm
     try brew install uv
-    try brew install tmux
     try brew install zsh
     try brew install tree
     try brew install diff-so-fancy
@@ -79,7 +77,6 @@ install_dependencies() {
     try brew install swiftlint
     try brew install googleworkspace-cli
     try brew install poppler # PDF tools, Claude Code reads PDF pages with them
-    try brew install cormacrelf/tap/dark-notify # automatic dark mode in tmux and neovim
     try brew install --cask docker-desktop
     try brew install --cask ghostty
     try brew install --cask visual-studio-code
@@ -139,7 +136,6 @@ create_directories() {
     mkdir -p ~/.config/ghostty
     mkdir -p ~/.config/git
     mkdir -p ~/.config/sol
-    mkdir -p ~/.config/tmux
     mkdir -p "$HOME/Library/Application Support/Code/User"
     mkdir -p "$HOME/Library/Application Support/Spaceman"
 }
@@ -155,18 +151,12 @@ create_symlinks() {
     ln -sf ~/.dotfiles/git/config.symlink ~/.config/git/config
     ln -sf ~/.dotfiles/git/ignore.symlink ~/.config/git/ignore
     
-    # Neovim
-    ln -sfn ~/.dotfiles/nvim.symlink ~/.config/nvim
-
     # Sol
     ln -sf ~/.dotfiles/sol/config.json.symlink ~/.config/sol/config.json
 
     # Spaceman
     ln -sf ~/.dotfiles/spaceman/config.toml.symlink "$HOME/Library/Application Support/Spaceman/config.toml"
 
-    # Tmux
-    ln -sf ~/.dotfiles/tmux/tmux.conf.symlink ~/.config/tmux/tmux.conf
-    
     # VS Code
     ln -sf ~/.dotfiles/vscode/settings.json.symlink "$HOME/Library/Application Support/Code/User/settings.json"
     ln -sf ~/.dotfiles/vscode/keybindings.json.symlink "$HOME/Library/Application Support/Code/User/keybindings.json"
