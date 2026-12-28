@@ -201,6 +201,14 @@ configure() {
     defaults write -g InitialKeyRepeat -int 15
     defaults write -g NSAutomaticSpellingCorrectionEnabled -bool false
 
+    # Caps Lock is Control. macOS keeps this per keyboard: the built-in one (0 0) and what is connected now.
+    # For another keyboard: System Settings > Keyboard > Keyboard Shortcuts > Modifier Keys
+    { echo 0x0 0x0; hidutil list --matching '{"PrimaryUsagePage":1,"PrimaryUsage":6}' | grep '^0x'; } | sort -u -k1,2 \
+        | while read -r vendor product _; do
+            defaults -currentHost write -g "com.apple.keyboard.modifiermapping.$((vendor))-$((product))-0" -array \
+                '<dict><key>HIDKeyboardModifierMappingSrc</key><integer>30064771129</integer><key>HIDKeyboardModifierMappingDst</key><integer>30064771300</integer></dict>'
+        done
+
     # Trackpad (built-in and Bluetooth): tap to click, and four fingers instead of three to swipe
     # between Spaces, because Spaceman uses three
     for trackpad in com.apple.AppleMultitouchTrackpad com.apple.driver.AppleBluetoothMultitouch.trackpad; do
