@@ -43,6 +43,14 @@ install_homebrew() {
     fi
 }
 
+# Installing Homebrew also installs the Command Line Tools and points macOS to them. Sol needs Xcode.
+select_xcode() {
+    if [ -d /Applications/Xcode.app ] && [[ "$(xcode-select -p 2> /dev/null)" != /Applications/Xcode.app/* ]]; then
+        print_status "Pointing macOS to Xcode..."
+        try sudo xcode-select -s /Applications/Xcode.app
+    fi
+}
+
 # Install dependencies using Homebrew. Only what is used often.
 install_dependencies() {
     print_status "Installing dependencies..."
@@ -250,6 +258,7 @@ main() {
     fi
     
     install_homebrew
+    select_xcode
     install_dependencies
     install_node
     create_directories

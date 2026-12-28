@@ -10,13 +10,11 @@ Meant for a fresh install. It installs only what is used often.
 
 1. Install Xcode and Things from the App Store. Xcode is big, so start with it
 2. Open Xcode once, and add your Apple account under Settings → Accounts: Sol is built with it
-3. Run `git` in a terminal window so macOS will prompt with an option to install the Command Line Tools
-4. Point macOS to Xcode, because step 3 points it to the Command Line Tools
+3. Finish setting up Xcode. It comes with `git`; the script installs the Command Line Tools
    ```bash
-   sudo xcode-select -s /Applications/Xcode.app
    sudo xcodebuild -runFirstLaunch
    ```
-5. Clone this repo into `~/.dotfiles`. Over https, which needs no sign-in
+4. Clone this repo into `~/.dotfiles`. Over https, which needs no sign-in
    ```bash
    git clone https://github.com/yn5/dotfiles.git ~/.dotfiles
    ```
