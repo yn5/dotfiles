@@ -1,5 +1,9 @@
 version = 1
 
+[settings]
+trackpad_swipe_threshold = 6
+menu_bar_icon = "off"
+
 [settings.gaps]
 inner = 5
 top = 5
