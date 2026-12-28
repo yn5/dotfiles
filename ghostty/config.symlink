@@ -4,3 +4,6 @@ quick-terminal-animation-duration = 0.13
 quick-terminal-screen = macos-menu-bar
 quick-terminal-size = 100%
 initial-window = false
+# Keep the text clear of rounded screen corners: the quick terminal fills the whole screen
+window-padding-x = 12
+window-padding-y = 2,12
