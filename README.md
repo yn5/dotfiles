@@ -37,15 +37,20 @@ run again.
    ```bash
    gh auth login
    ```
-4. Turn off Spotlight's `⌘Space` under System Settings → Keyboard → Keyboard Shortcuts → Spotlight:
+4. Set up your mind palaces (private Claude Code workspaces). The script finds them through your GitHub
+   sign-in and asks about each one. Run it again when there is a new one
+   ```bash
+   ~/.dotfiles/mind-palaces/install.sh
+   ```
+5. Turn off Spotlight's `⌘Space` under System Settings → Keyboard → Keyboard Shortcuts → Spotlight:
    Sol uses it
-5. Give Sol Accessibility access when macOS asks. The bootstrap script builds it from
+6. Give Sol Accessibility access when macOS asks. The bootstrap script builds it from
    [the fork](https://github.com/weaselandfox/sol#install-this-fork) in `~/code/wslfx/sol` (set `SOL_DIR`
    for another place). If Xcode wasn't ready, it says what to do; then run `~/.dotfiles/sol/install.sh`.
    Don't use Homebrew's `sol`: that is the original and would overwrite the fork
-6. Open Spaceman (tiling window manager) and give it Accessibility access. From macOS 27.3 that list is
+7. Open Spaceman (tiling window manager) and give it Accessibility access. From macOS 27.3 that list is
    called System & App Protection Override
-7. Make Zen the default browser, in its own settings
+8. Make Zen the default browser, in its own settings
 
 ## Keeping this up to date
 
