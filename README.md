@@ -44,16 +44,21 @@ run again.
    ```
 5. Turn off Spotlight's `⌘Space` under System Settings → Keyboard → Keyboard Shortcuts → Spotlight:
    Sol uses it
-6. Give Sol Accessibility access when macOS asks. The bootstrap script builds it from
+6. Give Sol, Spaceman and Ghostty full access to control the Mac: System Settings → Privacy & Security →
+   System & App Protection Override (Accessibility before macOS 27.3). Add each app and choose the full
+   access (*Bypass System Protections*), not chosen apps, because they have to work in every app. This lets
+   them read all keys and control everything, so give it to nothing else without a reason
+   - Sol: inserts emoji, pastes into other apps, locks the screen, opens AirDrop and records shortcuts.
+     Search, the calculator and its own shortcuts work without it
+   - Spaceman: moves and resizes the windows of every app
+   - Ghostty: the global `⌥Space` for the quick terminal. Quit and open it again afterwards. It opens
+     without a window. Also add it under System Settings → General → Login Items, because the shortcut only
+     works while Ghostty runs
+7. Only if Sol isn't there: the bootstrap script builds it from
    [the fork](https://github.com/weaselandfox/sol#install-this-fork) in `~/code/wslfx/sol` (set `SOL_DIR`
    for another place). If Xcode wasn't ready, it says what to do; then run `~/.dotfiles/sol/install.sh`.
    Don't use Homebrew's `sol`: that is the original and would overwrite the fork
-7. Open Spaceman (tiling window manager) and give it Accessibility access. From macOS 27.3 that list is
-   called System & App Protection Override
-8. Open Ghostty, give it access in the same list, and quit and open it again: without it, the global
-   `⌥Space` for the quick terminal does nothing. It opens without a window. Add it under System Settings →
-   General → Login Items, because the shortcut only works while Ghostty runs
-9. Make Zen the default browser, in its own settings
+8. Make Zen the default browser, in its own settings
 
 ## Keeping this up to date
 
