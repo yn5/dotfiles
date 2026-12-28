@@ -50,7 +50,10 @@ run again.
    Don't use Homebrew's `sol`: that is the original and would overwrite the fork
 7. Open Spaceman (tiling window manager) and give it Accessibility access. From macOS 27.3 that list is
    called System & App Protection Override
-8. Make Zen the default browser, in its own settings
+8. Open Ghostty, give it access in the same list, and quit and open it again: without it, the global
+   `⌥Space` for the quick terminal does nothing. It opens without a window. Add it under System Settings →
+   General → Login Items, because the shortcut only works while Ghostty runs
+9. Make Zen the default browser, in its own settings
 
 ## Keeping this up to date
 
