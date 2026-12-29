@@ -34,3 +34,27 @@ monitor = "main"
 [[workspaces]]
 workspace = 1
 monitor = "secondary"
+
+[[rules]]
+bundle_id = "com.apple.finder"
+action = "float"
+
+[[rules]]
+bundle_id = "app.zen-browser.zen"
+action = "route"
+workspace = 1
+
+[[rules]]
+bundle_id = "com.readdle.SparkDesktop"
+action = "route"
+workspace = 5
+
+[[rules]]
+bundle_id = "com.apple.ScreenSharing"
+action = "route"
+workspace = 4
+
+[[rules]]
+bundle_id = "com.anthropic.claudefordesktop"
+action = "route"
+workspace = 3
