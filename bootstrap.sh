@@ -84,6 +84,8 @@ install_dependencies() {
     try brew install xcode-build-server
     try brew install swiftlint
     try brew install googleworkspace-cli
+    try brew install hashicorp/tap/terraform # Homebrew's own terraform is an old version
+    try brew install rclone
     try brew install poppler # PDF tools, Claude Code reads PDF pages with them
     try brew install --cask ghostty
     try brew install --cask visual-studio-code
